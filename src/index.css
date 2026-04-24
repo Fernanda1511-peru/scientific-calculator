@@ -1,0 +1,70 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-app: #0a0a0f;
+  --bg-calc: #111118;
+  --bg-display: #0d0d13;
+  --bg-btn: #1a1a24;
+  --bg-btn-hover: #22222f;
+  --bg-btn-active: #2a2a3a;
+
+  --color-digit: #e8e8f0;
+  --color-op: #7eb8f7;
+  --color-fn: #7de8b8;
+  --color-eq: #ffffff;
+  --color-clr: #f77e7e;
+  --color-mem: #f7c97e;
+  --color-display-main: #ffffff;
+  --color-display-expr: #666688;
+  --color-display-mode: #444466;
+
+  --border-btn: rgba(255,255,255,0.06);
+  --border-op: rgba(126,184,247,0.25);
+  --border-fn: rgba(125,232,184,0.25);
+  --border-clr: rgba(247,126,126,0.25);
+  --border-mem: rgba(247,201,126,0.25);
+  --border-eq: rgba(255,255,255,0.3);
+
+  --accent-glow-op: rgba(126,184,247,0.15);
+  --accent-glow-fn: rgba(125,232,184,0.12);
+  --accent-glow-eq: rgba(255,255,255,0.1);
+
+  --font-display: 'Share Tech Mono', monospace;
+  --font-ui: 'Syne', sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg-app);
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--color-digit);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(126,184,247,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(125,232,184,0.04) 0%, transparent 60%),
+    var(--bg-app);
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
